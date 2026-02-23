@@ -1,0 +1,11 @@
+first_name,last_name,email,phone,room_number,subjects,profile_image
+Jane,Smith,jane.smith@school.edu,+1-555-0101,101,Mathematics|Calculus|Statistics,jane_smith.jpg
+John,Doe,john.doe@school.edu,+1-555-0102,202,English Literature|Creative Writing,john_doe.jpg
+Sarah,Johnson,sarah.johnson@school.edu,+1-555-0103,305,Biology|Chemistry|Environmental Science,sarah_johnson.jpg
+Michael,Williams,michael.williams@school.edu,+1-555-0104,404,History|Geography|Civics,
+Emily,Brown,emily.brown@school.edu,+1-555-0105,115,Art|Music|Drama,emily_brown.jpg
+Robert,Davis,robert.davis@school.edu,+1-555-0106,220,Physics|Computer Science,
+Amanda,Miller,amanda.miller@school.edu,+1-555-0107,310,Spanish|French,amanda_miller.jpg
+Christopher,Wilson,christopher.wilson@school.edu,+1-555-0108,418,Physical Education|Health,
+Jessica,Moore,jessica.moore@school.edu,+1-555-0109,125,Psychology|Sociology,
+Daniel,Taylor,daniel.taylor@school.edu,+1-555-0110,215,Economics|Business Studies|Accounting,
